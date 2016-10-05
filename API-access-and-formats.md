@@ -115,13 +115,13 @@ https://api.varden.info/smr/sitelist.php?format=yaml
 ---
 sites:
   -
-    domain: example.com
-    path: /
-    pattern: https?:\/\/([^\s\.]+\.)*example\.com(\/[^\s]*)?
+    domain: 'example.com'
+    path: '/'
+    pattern: 'https?:\/\/([^\s\.]+\.)*example\.com(\/[^\s]*)?'
     advertising: 3
     redistribution: 4
     miscellaneous: 5
-    notes: 
+    notes: ''
   -
     ...
 ```
