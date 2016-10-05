@@ -96,6 +96,36 @@ root
   └ ...
 ```
 
+## YAML Ain't Markup Language (YAML)
+
+### Request
+
+**Method 1**  
+https://api.varden.info/smr/sitelist.php  
+Headers:
+    
+    Accept: application/x-yaml
+
+**Method 2**  
+https://api.varden.info/smr/sitelist.php?format=yaml
+
+### Response
+
+```yaml
+---
+sites:
+  -
+    domain: example.com
+    path: /
+    pattern: https?:\/\/([^\s\.]+\.)*example\.com(\/[^\s]*)?
+    advertising: 3
+    redistribution: 4
+    miscellaneous: 5
+    notes: 
+  -
+    ...
+```
+
 ## Plain text
 
 ### Request
