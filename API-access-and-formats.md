@@ -147,3 +147,22 @@ example.net
 example.org
 ...
 ```
+
+## Hosts file (HOSTS.TXT)
+
+### Request
+
+**Method 1**  
+https://api.varden.info/smr/hosts.php
+
+### Response
+
+```
+# Informational header at the top of the file
+
+0.0.0.0	example.com
+0.0.0.0	example.net
+0.0.0.0	example.org
+
+# === End of StopModReposts site list ===
+```
