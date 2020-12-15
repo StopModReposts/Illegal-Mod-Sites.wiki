@@ -130,3 +130,17 @@ https://api.stopmodreposts.org/hosts.txt
 
 # === End of StopModReposts site list ===
 ```
+
+## uBlacklist format
+
+### Request
+
+https://api.stopmodreposts.org/ublacklist
+
+### Response
+
+```
+*://*.example.com/*
+*://*.example.net/*
+*://*.example.org/*
+```
