@@ -1,1 +1,1 @@
-Welcome to the Illegal-Mod-Sites wiki!
+Welcome to the StopModReposts Wiki!
