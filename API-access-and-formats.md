@@ -54,6 +54,8 @@ https://api.stopmodreposts.org/sites.xml
 
 The returned file is not gzip-compressed.
 
+> ⚠ NOTICE: This format will soon be removed from our API. Please use a different one.
+
 ### Request
 
 https://api.stopmodreposts.org/sites.nbt
