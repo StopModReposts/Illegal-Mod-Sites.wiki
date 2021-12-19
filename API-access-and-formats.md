@@ -50,33 +50,6 @@ https://api.stopmodreposts.org/sites.xml
 </sites>
 ```
 
-## Named Binary Tag (NBT)
-
-The returned file is not gzip-compressed.
-
-> ⚠ NOTICE: This format will soon be removed from our API. Please use a different one.
-
-### Request
-
-https://api.stopmodreposts.org/sites.nbt
-
-### Response
-
-```
-root
-└ [TAG_List] "sites"
-  ├ [TAG_Compound]
-  │ ├ [TAG_String] "domain"         → example.com
-  │ ├ [TAG_String] "path"           → /
-  │ ├ [TAG_String] "pattern"        → https?:\/\/([^\s\.]+\.)*example\.com(\/[^\s]*)?
-  │ ├ [TAG_Byte]   "advertising"    → 3
-  │ ├ [TAG_Byte]   "redistribution" → 4
-  │ ├ [TAG_Byte]   "miscellaneous"  → 5
-  │ └ [TAG_String] "notes"          → **Malware alert**
-  ├ ...
-  └ ...
-```
-
 ## YAML Ain't Markup Language (YAML)
 
 ### Request
