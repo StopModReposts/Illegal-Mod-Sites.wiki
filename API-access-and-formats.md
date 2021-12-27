@@ -4,6 +4,24 @@ StopModReposts provides its site list in various data formats that may be useful
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">The StopModReposts list</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://stopmodreposts.org/" property="cc:attributionName" rel="cc:attributionURL">StopModReposts</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="http://git.io/jaBI" rel="dct:source">http://git.io/jaBI</a>.
 
+&nbsp;
+
+> ℹ By using the API you agree to send annonymous usage data to our third party provider(s). More info below.
+
+&nbsp;
+&nbsp;
+
+## General usage
+1. To request the format of a specific game list, add the list's name between the request domain and path.
+E.g. All lists: https://api.stopmodreposts.org/sites.json, Minecraft only: https://api.stopmodreposts.org/minecraft/sites.json (because of minecraft.yaml).
+2. Empty site attributes are filled with "/". E.g. `"path": "/"`.
+
+&nbsp;
+&nbsp;
+***
+&nbsp;
+&nbsp;
+
 ## JavaScript Object Notation (JSON)
 
 ### Request
@@ -16,12 +34,9 @@ https://api.stopmodreposts.org/sites.json
 [
     {
         "domain": "example.com",
-        "path": "\/",
-        "pattern": "https?:\\\/\\\/([^\\s\\.]+\\.)*example\\.com(\\\/[^\\s]*)?",
-        "advertising": 3,
-        "redistribution": 4,
-        "miscellaneous": 5,
-        "notes": "**Malware alert!**"
+        "notes": "Malware alert!",
+        "path": "/",
+        "reason": "Illegal redistribution"
     },
     ...
 ]
@@ -39,12 +54,9 @@ https://api.stopmodreposts.org/sites.xml
 <sites>
     <site>
         <domain>example.com</domain>
+        <notes>Malware alert!</notes>
         <path>/</path>
-        <pattern>https?:\/\/([^\s\.]+\.)*example\.com(\/[^\s]*)?</pattern>
-        <advertising>3</advertising>
-        <redistribution>4</redistribution>
-        <miscellaneous>5</miscellaneous>
-        <notes>**Malware alert**</notes>
+        <reason>Illegal redistribution</reason>
     </site>
     ...
 </sites>
@@ -59,18 +71,11 @@ https://api.stopmodreposts.org/sites.yaml
 ### Response
 
 ```yaml
----
-sites:
-  -
-    domain: 'example.com'
-    path: '/'
-    pattern: 'https?:\/\/([^\s\.]+\.)*example\.com(\/[^\s]*)?'
-    advertising: 3
-    redistribution: 4
-    miscellaneous: 5
-    notes: ''
-  -
-    ...
+- domain: example.com
+  notes: Malware alert!
+  path: /
+  reason: Illegal redistribution
+  ...
 ```
 
 ## Plain text
@@ -102,6 +107,11 @@ https://api.stopmodreposts.org/hosts.txt
 0.0.0.0	example.com
 0.0.0.0	example.net
 0.0.0.0	example.org
+...
+0.0.0.0	www.example.com
+0.0.0.0	www.example.net
+0.0.0.0	www.example.org
+...
 
 # === End of StopModReposts site list ===
 ```
@@ -110,7 +120,7 @@ https://api.stopmodreposts.org/hosts.txt
 
 ### Request
 
-https://api.stopmodreposts.org/ublacklist
+https://api.stopmodreposts.org/ublacklist.txt
 
 ### Response
 
