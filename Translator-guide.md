@@ -6,7 +6,7 @@ First of all, thank you very much for willing to translate the Stop Mod Reposts 
 
 ## Where to translate
 
-All translations should be submitted through [this Crowdin project](https://crowdin.com/project/stop-mod-reposts). If your language is not listed, please [open an issue on the issue tracker here](https://github.com/StopModReposts/Illegal-Mod-Sites/issues/new?title=Add+translation+language&body=I+would+like+to+translate+the+StopModReposts+project+into+YOUR_LANGUAGE_HERE.+Please+add+it+to+the+translation+portal.) or tag project maintainer bilde2910 on the [Discord server](https://discordapp.com/invite/Y3J3Y4).
+All translations should be submitted through [this Crowdin project](https://crowdin.com/project/stopmodreposts-extension). If your language is not listed, please [open an issue on the issue tracker here](https://github.com/StopModReposts/Illegal-Mod-Sites/issues/new?title=Add+translation+language&body=I+would+like+to+translate+the+StopModReposts+project+into+YOUR_LANGUAGE_HERE.+Please+add+it+to+the+translation+portal.) or tag project maintainer bilde2910 on the [Discord server](https://discordapp.com/invite/Y3J3Y4).
 
 ### messages.json
 
