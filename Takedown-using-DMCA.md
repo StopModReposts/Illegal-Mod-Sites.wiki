@@ -1,5 +1,5 @@
 ## ⚠ **BEFORE YOU MAKE A DMCA REQUEST** 
-- you should always try to contact the owner(s) of the site! Some site admins take your content of their site if you ask. DMCAs should be your last option!
+- you should always try to contact the owner(s) of the site! Some site admins take down your content if you ask. DMCAs should be your last option!
 - you should make sure that your work is copyrighted (e.g. you haven't added any other licenses)
 
 **THIS IS NOT LEGAL ADVICE!** You should always inform yourself about the legal consequences of filing such a legal request!
